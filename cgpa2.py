@@ -1,5 +1,5 @@
 print("Hello world") 
-a = 10
+a = 17
 b = 6
 print(a + B)
 # edited on line
